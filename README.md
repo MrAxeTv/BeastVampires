@@ -8,6 +8,7 @@ A vampire survival and roleplay plugin for Minecraft. Survive the sun, manage a 
 
 - [Read the wiki](docs/gitbook/README.md)
 - [Install the plugin](docs/gitbook/getting-started/first-install.md)
+- [Play alongside BeastWereWolfs](docs/gitbook/gameplay/beastwerewolfs.md)
 - [Download the item resource packs](https://github.com/MrAxeTv/BeastVampires/releases/tag/packs-0.1.0-r1)
 - [Marketplace descriptions](marketplace/README.md)
 

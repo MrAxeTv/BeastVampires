@@ -12,6 +12,7 @@
 * [Becoming a Vampire](gameplay/transformation.md)
 * [Blood and Powers](gameplay/blood-and-powers.md)
 * [Hunters and Rituals](gameplay/hunters-and-rituals.md)
+* [Playing with BeastWereWolfs](gameplay/beastwerewolfs.md)
 
 ## Equipment and Artwork
 

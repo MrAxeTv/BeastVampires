@@ -21,4 +21,5 @@ BeastVampires brings a blood reserve, a timed transformation, and sunlight survi
 | Find a player command or permission | [Player commands and permissions](commands/player-commands.md) |
 | Manage player states or issue items | [Administrator commands](commands/admin-commands.md) |
 | Defend against vampires or set up rituals | [Hunters and rituals](gameplay/hunters-and-rituals.md) |
+| Run vampires and werewolves on the same server | [Playing with BeastWereWolfs](gameplay/beastwerewolfs.md) |
 | Back up or troubleshoot a server | [Storage and troubleshooting](troubleshooting/common-issues.md) |

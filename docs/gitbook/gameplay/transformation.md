@@ -41,3 +41,4 @@ Holy water can clear an eligible infection before transformation. The light alta
 - [Blood and powers](blood-and-powers.md)
 - [Hunters and rituals](hunters-and-rituals.md)
 - [Sunlight and jewelry](../equipment/sunlight-jewelry.md)
+- [Species rules with BeastWereWolfs installed](beastwerewolfs.md#vampire-and-werewolf-progression)

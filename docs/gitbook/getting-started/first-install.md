@@ -18,6 +18,6 @@ You need a Minecraft Java server and [BeastLib 1.6.32 or newer](https://modrinth
 
 - **BeastRPGArmory** gives rings, amulets, and bracelets dedicated equipment positions. Without it, default jewelry rules use native positions and offhand. [Equipment guide](../equipment/sunlight-jewelry.md)
 - **Resource packs** add custom artwork to the six example jewelry pieces. Choose a ZIP for the player's client version. [Pack downloads](../resource-packs/installation.md)
-- **BeastWereWolfs** adds a separate supernatural progression with cross-plugin transition checks. [BeastWereWolfs guide](https://github.com/MrAxeTv/BeastWereWolfs/tree/main/docs/gitbook)
+- **BeastWereWolfs** adds werewolf progression, species checks, and vampire-hunting tools. [Playing with BeastWereWolfs](../gameplay/beastwerewolfs.md)
 
 Run a normal restart when replacing the plugin JAR. Use `/bv reload` for supported configuration changes. [Configuration](configuration.md)

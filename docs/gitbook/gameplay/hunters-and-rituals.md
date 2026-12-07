@@ -31,3 +31,4 @@ Server owners can tune the recipes, herb protection, stake damage, and altar str
 - [Becoming a vampire](transformation.md)
 - [Player commands](../commands/player-commands.md)
 - [Sunlight and jewelry](../equipment/sunlight-jewelry.md)
+- [Blood Trail Compass and Warding Salt from BeastWereWolfs](beastwerewolfs.md#blood-trail-compass)
