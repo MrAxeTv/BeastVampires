@@ -1,0 +1,107 @@
+[CENTER]
+[IMG]https://raw.githubusercontent.com/MrAxeTv/BeastVampires/main/docs/gitbook/assets/images/beastvampires-eclipse-amulet.png[/IMG]
+
+[SIZE=6][B][COLOR=#E26794]BeastVampires[/COLOR][/B][/SIZE]
+[SIZE=4][B]Vampire Transformation, Blood Feeding, Sunlight Jewelry & Hunter Gear[/B][/SIZE]
+
+[B]Survive the Transition. Control your thirst. Find a way to walk in daylight.[/B]
+
+Add a configurable vampire role to your survival server, RPG world, or social SMP. A human takes vampire blood, dies during the exposure window, and must feed on a human to finish the Transition. Once turned, the vampire manages a separate blood reserve, earns stronger tiers, and chooses when to risk the sun.
+[/CENTER]
+
+[SIZE=5][B][COLOR=#E26794]From Human to Vampire[/COLOR][/B][/SIZE]
+
+[LIST=1]
+[*][B]Take vampire blood.[/B] Drink a genuine vampire blood bottle or accept an offer from another player. With the default settings, the blood remains in your system for 24 real-world hours.
+[*][B]Enter Transition.[/B] Die while exposed to enter a 30-minute Transition. Deal with configurable symptoms while you find a source of human blood.
+[*][B]Complete the change.[/B] Feed on another human player or drink a qualifying human blood flask. Your original vampire donor remains your sire when the blood has verified provenance.
+[/LIST]
+
+A successful vampire bite can also start a gradual infection. Servers can enable an optional dark altar route, adjust clock and failure rules, and decide which blood sources can complete the change. Transition deadlines and source details survive a restart.
+
+[SIZE=5][B][COLOR=#E26794]Blood, Feeding & Vampire Tiers[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Feed on a nearby target.[/B] Aim at a player or configured animal. Feed once or start a bounded feeding session that respects range, line of sight, protection checks, cooldowns, and accepted damage.
+[*][B]Share blood by consent.[/B] A human donor can offer a bite. Vampires can also offer their own blood for exposure. These are separate player actions.
+[*][B]Bottle blood for later.[/B] Store reserve blood in flasks, bottle vampire blood, or collect human blood with its donor recorded. Server-issued serials prevent a blood item from crediting a second redemption.
+[*][B]Progress through four starting tiers.[/B] Newly Turned, Vampire, Elder, and Ancient increase blood capacity and can improve sunlight resistance. Owners can configure more tiers and adjust thresholds. The built-in progression tracks eligible time played as a vampire.
+[*][B]Manage thirst and healing.[/B] Regeneration spends blood. Starvation and frenzy have separate settings for damage, thresholds, recovery, and cooldowns. Low blood can make feeding stronger while accelerating drain.
+[/LIST]
+
+[SIZE=5][B][COLOR=#AD8BFF]Vampire Abilities[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Bloodlust[/B] boosts combat and feeding for a short time and increases blood drain.
+[*][B]Night Vision[/B] gives a timed view through darkness.
+[*][B]Shriek[/B] slows eligible visible mobs and players nearby.
+[*][B]Compulsion[/B] briefly blinds and slows an eligible player and blocks their attacks on the caster. Protection and immunity rules apply.
+[/LIST]
+
+Tune each ability's blood cost, cooldown, duration, access permission, and minimum tier. Ability cooldowns persist across restarts. Players can see available powers through [B]/vampire abilities[/B].
+
+[SIZE=5][B][COLOR=#FFCA82]Sunlight & Craftable Jewelry[/COLOR][/B][/SIZE]
+
+Sun exposure can burn or weaken a vampire in the open. Shelter, armor, tier bonuses, and protective jewelry give players ways to manage daylight. The six default jewels come with shapeless recipes and complete protection while active.
+
+[LIST]
+[*][B]Rings[/B] · Daylight Signet has unlimited uses. Twilight Seal holds 3,600 charges.
+[*][B]Amulets[/B] · Aetherheart Amulet has unlimited uses. Eclipse Amulet holds 7,200 charges.
+[*][B]Bracelets[/B] · Sunforged Cuff has unlimited uses. Chronomancer Cuff holds 2,400 charges.
+[/LIST]
+
+A finite piece spends a charge when it protects against an accepted sunlight check. Its charges are stored on the item. The strongest eligible jewel applies, and depleted examples stay as keepsakes by default. Owners can set partial protection and choose whether a depleted piece breaks.
+
+[LIST]
+[*][B]BeastRPGArmory[/B] uses two ring positions, a dedicated amulet position, and a bracelet position when the layout supports it. Older BeastRPGInventory installations are supported when Armory is absent.
+[*][B]Native placement[/B] lets a jewel protect from one of its configured positions or the offhand when running without RPG equipment. The starting layout is ring, bracelet, amulet, bracelet, ring across the main inventory's top-left cells.
+[*][B]Quick equip[/B] supports right-clicking a held jewel and Shift-left-clicking in the personal inventory. Native quick equip uses the first empty configured position for that item type and swaps with the first compatible occupied position when full.
+[*][B]Any-inventory mode[/B] is available for servers that want protective pieces to work anywhere in the player's own inventory.
+[/LIST]
+
+[SIZE=5][B][COLOR=#8ED4BA]Human Counterplay[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Anti-vampire herbs[/B] give humans resistance to feeding and compulsion. They harm vampires under the configured contact and consumption rules.
+[*][B]Wooden stakes[/B] add damage against vampires. Servers can enable a finishing-strike rule.
+[*][B]Holy water[/B] harms vampires in its splash and can cure eligible infected humans.
+[*][B]Light altars[/B] cure infection or vampirism through configurable structures and offerings. Dark altars are optional and can start the path to vampirism.
+[/LIST]
+
+[SIZE=5][B][COLOR=#FFCA82]Optional Resource Packs[/COLOR][/B][/SIZE]
+
+The Enchanted Clockwork Jewelry packs add six original item textures with brass, silver, gemstones, and arcane details. Choose the ZIP for your Minecraft Java client. Default gameplay works with vanilla item appearances.
+
+[LIST]
+[*]Available pack targets are [B]Java 1.20, 1.21.4, and 26.2[/B].
+[*]Install the ZIP through Minecraft's Resource Packs menu, or deliver that version of the ZIP using your server's resource-pack setup.
+[/LIST]
+
+[URL='https://github.com/MrAxeTv/BeastVampires/releases'][B]Download resource packs and see checksums[/B][/URL]
+
+[SIZE=5][B][COLOR=#AD8BFF]Commands, Configuration & Extensions[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]/vampire[/B] opens your status card. [B]/vampire help[/B] shows player commands with usage, descriptions, and clickable suggestions.
+[*][B]/vampire feed[/B], [B]/vampire flask[/B], and [B]/vampire blood offer[/B] cover the main feeding and blood routes. [B]/vampire lineage[/B] shows the recorded sire chain.
+[*][B]/bv help[/B] opens administration. Staff can inspect profiles, turn or cure a player, manage blood or tiers, give custom items, and reload validated settings.
+[*][B]YAML settings[/B] control enabled worlds, vampire strengths and weaknesses, recipes, rituals, tiers, ability permissions, and localized messages.
+[*][B]Persistent data[/B] uses SQLite by default, with optional MySQL. Blood, lineage, transitions, cooldowns, and item delivery records are saved across restarts.
+[*][B]Bukkit API[/B] exposes vampire profiles, custom blood sources, abilities, progression providers, weaknesses, and gameplay events. BeastWereWolfs can check vampire status when both plugins are installed.
+[/LIST]
+
+[SIZE=5][B][COLOR=#8ED4BA]Requirements & Getting Started[/COLOR][/B][/SIZE]
+
+[LIST=1]
+[*]Install [URL='https://modrinth.com/plugin/beastlib'][B]BeastLib[/B][/URL] 1.6.32 or newer and BeastVampires in your server's [B]plugins[/B] folder. Use the Java runtime required by that server.
+[*]Start the server and wait for BeastVampires to report [B]READY[/B]. Review [B]config.yml[/B], [B]transformation.yml[/B], [B]vampire-blood.yml[/B], [B]blood-items.yml[/B], and the [B]Lang[/B] folder.
+[*]Try [B]/vampire help[/B] and [B]/bv help[/B]. Install BeastRPGArmory for dedicated equipment slots or use native placement.
+[/LIST]
+
+The Minecraft Java server baseline is [B]1.20[/B]. Verification covers Paper 1.20, the Spigot 26.2 runtime, and the Armory equipment and charge path on Paper 26.3. Folia is unsupported.
+
+[SIZE=5][B][COLOR=#E26794]Documentation & Support[/COLOR][/B][/SIZE]
+
+[URL='https://github.com/MrAxeTv/BeastVampires/blob/main/docs/gitbook/README.md'][B]Read the BeastVampires wiki[/B][/URL] · [URL='https://github.com/MrAxeTv/BeastVampires'][B]Public resources[/B][/URL] · [URL='https://discord.com/invite/a2pdAsPS7G'][B]Official Beast Community Discord[/B][/URL]
+
+For support, include the BeastVampires and BeastLib versions, the Minecraft server build, the relevant setting, and the console lines around the issue.

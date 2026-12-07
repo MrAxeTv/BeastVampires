@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastVampires
+  structure:
+    - type: space
+      key: beastvampires
+      title: BeastVampires
+      path: beastvampires
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
